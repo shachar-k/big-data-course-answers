@@ -13,3 +13,9 @@ Q1 - code file: https://github.com/shachar-k/big-data-course-answers/blob/main/s
 Q2: screenshot of printed result:
 
 ![Q2 printed result](<Screenshot 2026-12-09 143804.png>)
+
+
+ex3: 
+Q1: screenshot of DAG:
+
+![Q1 screenshot of DAG](<Screenshot 2026-12-09 145400.png>)
