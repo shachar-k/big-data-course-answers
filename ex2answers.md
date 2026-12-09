@@ -25,3 +25,9 @@ Q1: code file: https://github.com/shachar-k/big-data-course-answers/blob/main/sp
 
 Q2: screenshot of result:
 ![Q2 printed result](<Screenshot 2026-12-09 151255.png>)
+
+ex5:
+Q1: code file: https://github.com/shachar-k/big-data-course-answers/blob/main/count_words_in_line.py 
+
+Q2: screenshot of result:
+![Q2 printed result](<Screenshot 2026-12-09 153151.png>)
