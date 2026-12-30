@@ -6,5 +6,18 @@
 
 ![sql result](./Screenshot%202026-12-30%20142650.png)
 
+# exersices:
 
-docker exec -it 4a4994ce478b9e39580982fa51204bf9646bdddc86c453acf1908f22071c66c2 /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic input_topic_1 --from-beginning
+## producer:
+
+[producer](./producer.py)
+
+## consumer:
+[consumer](./consumer.ipynb)
+
+## screenshots:
+query2
+![query2](<Screenshot 2026-12-30 172212.png>)
+
+getting topic works
+![getting topic works](<Screenshot 2026-12-30 172229.png>)
